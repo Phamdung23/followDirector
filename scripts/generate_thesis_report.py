@@ -590,5 +590,5 @@ def write_docx() -> None:
 
 if __name__ == "__main__":
     write_docx()
-    print(OUT)
+    print(OUT.name)
     print(OUT.stat().st_size)
